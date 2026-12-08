@@ -1,27 +1,26 @@
 {
-  "bundle_path": "marketing/content/2026-11-07-lou-vegas-lazy-6",
-  "post_id": "2026-11-07-lou-vegas-lazy-6",
+  "bundle_path": "marketing/content/2026-11-13-lou-revenge-bet-5",
+  "post_id": "2026-11-13-lou-revenge-bet-5",
   "product": "confessionsofaloser",
-  "slug": "lou-vegas-lazy-6",
-  "title": "What I Should Have Done: The Rules I Use Now",
-  "teaser": "Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me.",
-  "arc": "The $400 I Gave Vegas Because I Was Lazy",
-  "mistake_number": 3,
-  "post_number": 6,
-  "scheduled_date": "2026-11-07",
+  "slug": "lou-revenge-bet-5",
+  "title": "The Slow Coward Crawl",
+  "teaser": "Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it.",
+  "arc": "The Revenge Bet",
+  "mistake_number": 7,
+  "post_number": 5,
+  "scheduled_date": "2026-11-13",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
-    "sports betting",
+    "revenge betting",
     "gambling",
-    "money mistakes",
+    "tilt",
     "confessions",
     "Gen X",
-    "personal finance",
-    "regret"
+    "predeve"
   ],
   "channels": {
     "substack": {
@@ -128,23 +127,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #3 of 943, part 6 of 7.\n\n\"Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me.\"\n\nWhat I Should Have Done: The Rules I Use Now\n\n{{substack_url}}",
-        "So here are the actual things I do. If you take one and use it, great. If you take none, I don't care. This isn't a framework. It's a list of specific things a specific idiot has to do to stay out of trouble.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #3, part 6 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #7 of 943, part 5 of 7.\n\n\"Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it.\"\n\nThe Slow Coward Crawl\n\n{{substack_url}}",
+        "That was eight months after the $50 night. Eight months. Do you understand that? It took eight months from the moment I knew, sober and clear, that I had a problem, to the moment I actually took a real action.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #7, part 5 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #3 of 943, part 6 of 7.\n\n\"Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me.\"\n\nWhat I Should Have Done: The Rules I Use Now\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #7 of 943, part 5 of 7.\n\n\"Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it.\"\n\nThe Slow Coward Crawl\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #3. Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me. {{substack_url}}"
+        "Lou Zerr, mistake #7. Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets  {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #3. Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me. {{substack_url}}"
+      "selected": "Lou Zerr, mistake #7. Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets  {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The $400 I Gave Vegas Because I Was Lazy",
-    "mistake": "#3 of 943",
-    "post": "6 of 7",
-    "teaser": "Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me."
-  }
+    "arc": "The Revenge Bet",
+    "mistake": "#7 of 943",
+    "post": "5 of 7",
+    "teaser": "Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it."
+  },
+  "publish_date": "2026-12-08"
 }

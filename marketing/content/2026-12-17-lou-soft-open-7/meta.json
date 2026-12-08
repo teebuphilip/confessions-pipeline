@@ -1,24 +1,25 @@
 {
-  "bundle_path": "marketing/content/2026-12-05-lou-hedge-7",
-  "post_id": "2026-12-05-lou-hedge-7",
+  "bundle_path": "marketing/content/2026-11-28-lou-soft-open-7",
+  "post_id": "2026-11-28-lou-soft-open-7",
   "product": "confessionsofaloser",
-  "slug": "lou-hedge-7",
-  "title": "The Tail: What It Still Costs",
-  "teaser": "My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place.",
-  "arc": "The Hedge That Ate Itself",
-  "mistake_number": 6,
+  "slug": "lou-soft-open-7",
+  "title": "The Tail: What It Still Costs Me",
+  "teaser": "The crack in the tile is a receipt. I brush my teeth in front of it every morning.",
+  "arc": "The Soft Open That Made Me Look Stupid",
+  "mistake_number": 5,
   "post_number": 7,
-  "scheduled_date": "2026-12-05",
+  "scheduled_date": "2026-11-28",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
-    "hedging",
     "sports betting",
-    "gambling math",
+    "gambling",
+    "soft lines",
     "confessions",
+    "Gen X",
     "predeve"
   ],
   "channels": {
@@ -126,23 +127,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #6 of 943, part 7 of 7.\n\n\"My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place.\"\n\nThe Tail: What It Still Costs\n\n{{substack_url}}",
-        "That's the material cost. It's real. It's not the biggest one.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #6, part 7 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #5 of 943, part 7 of 7.\n\n\"The crack in the tile is a receipt. I brush my teeth in front of it every morning.\"\n\nThe Tail: What It Still Costs Me\n\n{{substack_url}}",
+        "My brother and I do not talk the way we used to. We talk. But there is a topic between us now, and the topic sits in the middle of every phone call, and we work around it. He knows I gambled. He does not know the actual number. That means every conversation contains a small ongoing lie, and small ongoing lies age badly. I can feel him waiting for me to say the real number. I can feel myself not saying it. This has gone on for four months. It will probably go on for longer, because the longer it goes on the harder it becomes to correct, which is a mechanic I described in the last post and am now demonstrating in real time.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #5, part 7 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #6 of 943, part 7 of 7.\n\n\"My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place.\"\n\nThe Tail: What It Still Costs\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #5 of 943, part 7 of 7.\n\n\"The crack in the tile is a receipt. I brush my teeth in front of it every morning.\"\n\nThe Tail: What It Still Costs Me\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #6. My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to p {{substack_url}}"
+        "Lou Zerr, mistake #5. The crack in the tile is a receipt. I brush my teeth in front of it every morning. {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #6. My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to p {{substack_url}}"
+      "selected": "Lou Zerr, mistake #5. The crack in the tile is a receipt. I brush my teeth in front of it every morning. {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The Hedge That Ate Itself",
-    "mistake": "#6 of 943",
+    "arc": "The Soft Open That Made Me Look Stupid",
+    "mistake": "#5 of 943",
     "post": "7 of 7",
-    "teaser": "My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place."
-  }
+    "teaser": "The crack in the tile is a receipt. I brush my teeth in front of it every morning."
+  },
+  "publish_date": "2026-12-14"
 }

@@ -1,25 +1,24 @@
 {
-  "bundle_path": "marketing/content/2026-11-27-lou-soft-open-6",
-  "post_id": "2026-11-27-lou-soft-open-6",
+  "bundle_path": "marketing/content/2026-12-05-lou-hedge-7",
+  "post_id": "2026-12-05-lou-hedge-7",
   "product": "confessionsofaloser",
-  "slug": "lou-soft-open-6",
-  "title": "What I Should Have Done",
-  "teaser": "Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't.",
-  "arc": "The Soft Open That Made Me Look Stupid",
-  "mistake_number": 5,
-  "post_number": 6,
-  "scheduled_date": "2026-11-27",
+  "slug": "lou-hedge-7",
+  "title": "The Tail: What It Still Costs",
+  "teaser": "My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place.",
+  "arc": "The Hedge That Ate Itself",
+  "mistake_number": 6,
+  "post_number": 7,
+  "scheduled_date": "2026-12-05",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
+    "hedging",
     "sports betting",
-    "gambling",
-    "soft lines",
+    "gambling math",
     "confessions",
-    "Gen X",
     "predeve"
   ],
   "channels": {
@@ -127,23 +126,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #5 of 943, part 6 of 7.\n\n\"Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't.\"\n\nWhat I Should Have Done\n\n{{substack_url}}",
-        "Two. Check at least two venues before entering. If the book and another shop disagree by more than five cents on the same event, one of them is wrong, and it is not you who knows which one. The disagreement is not your opportunity. The disagreement is information about which venue has caught up to reality. Wait for them to converge within five cents. Then enter, if you must enter at all, on the side with more volume.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #5, part 6 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #6 of 943, part 7 of 7.\n\n\"My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place.\"\n\nThe Tail: What It Still Costs\n\n{{substack_url}}",
+        "That's the material cost. It's real. It's not the biggest one.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #6, part 7 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #5 of 943, part 6 of 7.\n\n\"Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't.\"\n\nWhat I Should Have Done\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #6 of 943, part 7 of 7.\n\n\"My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place.\"\n\nThe Tail: What It Still Costs\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #5. Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't. {{substack_url}}"
+        "Lou Zerr, mistake #6. My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to p {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #5. Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't. {{substack_url}}"
+      "selected": "Lou Zerr, mistake #6. My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to p {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The Soft Open That Made Me Look Stupid",
-    "mistake": "#5 of 943",
-    "post": "6 of 7",
-    "teaser": "Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't."
-  }
+    "arc": "The Hedge That Ate Itself",
+    "mistake": "#6 of 943",
+    "post": "7 of 7",
+    "teaser": "My body still does a small alert at 7am on Sundays, waiting for me to place a bet I'm not going to place."
+  },
+  "publish_date": "2026-12-16"
 }

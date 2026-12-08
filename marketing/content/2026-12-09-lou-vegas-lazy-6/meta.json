@@ -1,26 +1,27 @@
 {
-  "bundle_path": "marketing/content/2026-11-14-lou-revenge-bet-6",
-  "post_id": "2026-11-14-lou-revenge-bet-6",
+  "bundle_path": "marketing/content/2026-11-07-lou-vegas-lazy-6",
+  "post_id": "2026-11-07-lou-vegas-lazy-6",
   "product": "confessionsofaloser",
-  "slug": "lou-revenge-bet-6",
-  "title": "What I Should Have Done",
-  "teaser": "If you use the word thesis about a bet, you are not being professional. You are writing a permission slip.",
-  "arc": "The Revenge Bet",
-  "mistake_number": 7,
+  "slug": "lou-vegas-lazy-6",
+  "title": "What I Should Have Done: The Rules I Use Now",
+  "teaser": "Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me.",
+  "arc": "The $400 I Gave Vegas Because I Was Lazy",
+  "mistake_number": 3,
   "post_number": 6,
-  "scheduled_date": "2026-11-14",
+  "scheduled_date": "2026-11-07",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
-    "revenge betting",
+    "sports betting",
     "gambling",
-    "tilt",
+    "money mistakes",
     "confessions",
     "Gen X",
-    "predeve"
+    "personal finance",
+    "regret"
   ],
   "channels": {
     "substack": {
@@ -127,23 +128,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #7 of 943, part 6 of 7.\n\n\"If you use the word thesis about a bet, you are not being professional. You are writing a permission slip.\"\n\nWhat I Should Have Done\n\n{{substack_url}}",
-        "1. Never open the account the day after a loss. Not to check. Not to look. Not to \"see the balance.\" The 12:14pm click at your desk is the whole game. Once the app is open, you have already lost the next fight, you just don't know it yet. The rule is 48 hours minimum after any loss. Not a suggestion. A rule.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #7, part 6 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #3 of 943, part 6 of 7.\n\n\"Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me.\"\n\nWhat I Should Have Done: The Rules I Use Now\n\n{{substack_url}}",
+        "So here are the actual things I do. If you take one and use it, great. If you take none, I don't care. This isn't a framework. It's a list of specific things a specific idiot has to do to stay out of trouble.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #3, part 6 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #7 of 943, part 6 of 7.\n\n\"If you use the word thesis about a bet, you are not being professional. You are writing a permission slip.\"\n\nWhat I Should Have Done\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #3 of 943, part 6 of 7.\n\n\"Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me.\"\n\nWhat I Should Have Done: The Rules I Use Now\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #7. If you use the word thesis about a bet, you are not being professional. You are writing a permission {{substack_url}}"
+        "Lou Zerr, mistake #3. Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me. {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #7. If you use the word thesis about a bet, you are not being professional. You are writing a permission {{substack_url}}"
+      "selected": "Lou Zerr, mistake #3. Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me. {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The Revenge Bet",
-    "mistake": "#7 of 943",
+    "arc": "The $400 I Gave Vegas Because I Was Lazy",
+    "mistake": "#3 of 943",
     "post": "6 of 7",
-    "teaser": "If you use the word thesis about a bet, you are not being professional. You are writing a permission slip."
-  }
+    "teaser": "Nine boring rules from an idiot who lost $612 to learn them. Boring is what saved me."
+  },
+  "publish_date": "2026-12-06"
 }

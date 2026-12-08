@@ -1,27 +1,26 @@
 {
-  "bundle_path": "marketing/content/2026-11-08-lou-vegas-lazy-7",
-  "post_id": "2026-11-08-lou-vegas-lazy-7",
+  "bundle_path": "marketing/content/2026-11-14-lou-revenge-bet-6",
+  "post_id": "2026-11-14-lou-revenge-bet-6",
   "product": "confessionsofaloser",
-  "slug": "lou-vegas-lazy-7",
-  "title": "The Tail: What It Still Costs Me",
-  "teaser": "She still checks my phone every Sunday night. It's been fourteen months. That's the shape of the marriage now.",
-  "arc": "The $400 I Gave Vegas Because I Was Lazy",
-  "mistake_number": 3,
-  "post_number": 7,
-  "scheduled_date": "2026-11-08",
+  "slug": "lou-revenge-bet-6",
+  "title": "What I Should Have Done",
+  "teaser": "If you use the word thesis about a bet, you are not being professional. You are writing a permission slip.",
+  "arc": "The Revenge Bet",
+  "mistake_number": 7,
+  "post_number": 6,
+  "scheduled_date": "2026-11-14",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
-    "sports betting",
+    "revenge betting",
     "gambling",
-    "money mistakes",
+    "tilt",
     "confessions",
     "Gen X",
-    "personal finance",
-    "regret"
+    "predeve"
   ],
   "channels": {
     "substack": {
@@ -128,23 +127,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #3 of 943, part 7 of 7.\n\n\"She still checks my phone every Sunday night. It's been fourteen months. That's the shape of the marriage now.\"\n\nThe Tail: What It Still Costs Me\n\n{{substack_url}}",
-        "I wanted her to stop, for a while. I thought if I did everything right for six months, twelve months, she'd stop needing to check. That was another one of my philosophies. Turns out philosophies about other people are just wishes with a shirt on.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #3, part 7 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #7 of 943, part 6 of 7.\n\n\"If you use the word thesis about a bet, you are not being professional. You are writing a permission slip.\"\n\nWhat I Should Have Done\n\n{{substack_url}}",
+        "1. Never open the account the day after a loss. Not to check. Not to look. Not to \"see the balance.\" The 12:14pm click at your desk is the whole game. Once the app is open, you have already lost the next fight, you just don't know it yet. The rule is 48 hours minimum after any loss. Not a suggestion. A rule.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #7, part 6 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #3 of 943, part 7 of 7.\n\n\"She still checks my phone every Sunday night. It's been fourteen months. That's the shape of the marriage now.\"\n\nThe Tail: What It Still Costs Me\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #7 of 943, part 6 of 7.\n\n\"If you use the word thesis about a bet, you are not being professional. You are writing a permission slip.\"\n\nWhat I Should Have Done\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #3. She still checks my phone every Sunday night. It's been fourteen months. That's the shape of the mar {{substack_url}}"
+        "Lou Zerr, mistake #7. If you use the word thesis about a bet, you are not being professional. You are writing a permission {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #3. She still checks my phone every Sunday night. It's been fourteen months. That's the shape of the mar {{substack_url}}"
+      "selected": "Lou Zerr, mistake #7. If you use the word thesis about a bet, you are not being professional. You are writing a permission {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The $400 I Gave Vegas Because I Was Lazy",
-    "mistake": "#3 of 943",
-    "post": "7 of 7",
-    "teaser": "She still checks my phone every Sunday night. It's been fourteen months. That's the shape of the marriage now."
-  }
+    "arc": "The Revenge Bet",
+    "mistake": "#7 of 943",
+    "post": "6 of 7",
+    "teaser": "If you use the word thesis about a bet, you are not being professional. You are writing a permission slip."
+  },
+  "publish_date": "2026-12-09"
 }

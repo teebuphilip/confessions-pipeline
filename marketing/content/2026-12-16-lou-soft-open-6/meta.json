@@ -1,23 +1,23 @@
 {
-  "bundle_path": "marketing/content/2026-11-13-lou-revenge-bet-5",
-  "post_id": "2026-11-13-lou-revenge-bet-5",
+  "bundle_path": "marketing/content/2026-11-27-lou-soft-open-6",
+  "post_id": "2026-11-27-lou-soft-open-6",
   "product": "confessionsofaloser",
-  "slug": "lou-revenge-bet-5",
-  "title": "The Slow Coward Crawl",
-  "teaser": "Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it.",
-  "arc": "The Revenge Bet",
-  "mistake_number": 7,
-  "post_number": 5,
-  "scheduled_date": "2026-11-13",
+  "slug": "lou-soft-open-6",
+  "title": "What I Should Have Done",
+  "teaser": "Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't.",
+  "arc": "The Soft Open That Made Me Look Stupid",
+  "mistake_number": 5,
+  "post_number": 6,
+  "scheduled_date": "2026-11-27",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
-    "revenge betting",
+    "sports betting",
     "gambling",
-    "tilt",
+    "soft lines",
     "confessions",
     "Gen X",
     "predeve"
@@ -127,23 +127,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #7 of 943, part 5 of 7.\n\n\"Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it.\"\n\nThe Slow Coward Crawl\n\n{{substack_url}}",
-        "That was eight months after the $50 night. Eight months. Do you understand that? It took eight months from the moment I knew, sober and clear, that I had a problem, to the moment I actually took a real action.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #7, part 5 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #5 of 943, part 6 of 7.\n\n\"Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't.\"\n\nWhat I Should Have Done\n\n{{substack_url}}",
+        "Two. Check at least two venues before entering. If the book and another shop disagree by more than five cents on the same event, one of them is wrong, and it is not you who knows which one. The disagreement is not your opportunity. The disagreement is information about which venue has caught up to reality. Wait for them to converge within five cents. Then enter, if you must enter at all, on the side with more volume.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #5, part 6 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #7 of 943, part 5 of 7.\n\n\"Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it.\"\n\nThe Slow Coward Crawl\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #5 of 943, part 6 of 7.\n\n\"Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't.\"\n\nWhat I Should Have Done\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #7. Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets  {{substack_url}}"
+        "Lou Zerr, mistake #5. Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't. {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #7. Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets  {{substack_url}}"
+      "selected": "Lou Zerr, mistake #5. Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't. {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The Revenge Bet",
-    "mistake": "#7 of 943",
-    "post": "5 of 7",
-    "teaser": "Cutting back is not quitting. Cutting back is the negotiation you do with your addiction so it lets you keep it."
-  }
+    "arc": "The Soft Open That Made Me Look Stupid",
+    "mistake": "#5 of 943",
+    "post": "6 of 7",
+    "teaser": "Twelve rules that cost me $9,796. I follow ten of them. Guess which two I don't."
+  },
+  "publish_date": "2026-12-13"
 }

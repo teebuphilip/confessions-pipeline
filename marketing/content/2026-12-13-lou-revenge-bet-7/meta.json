@@ -1,23 +1,23 @@
 {
-  "bundle_path": "marketing/content/2026-11-22-lou-soft-open-1",
-  "post_id": "2026-11-22-lou-soft-open-1",
+  "bundle_path": "marketing/content/2026-11-15-lou-revenge-bet-7",
+  "post_id": "2026-11-15-lou-revenge-bet-7",
   "product": "confessionsofaloser",
-  "slug": "lou-soft-open-1",
-  "title": "The Soft Open That Made Me Look Stupid",
-  "teaser": "I put $2,400 on a price that didn't exist yet, in a bathrobe, at 11:47 AM.",
-  "arc": "The Soft Open That Made Me Look Stupid",
-  "mistake_number": 5,
-  "post_number": 1,
-  "scheduled_date": "2026-11-22",
+  "slug": "lou-revenge-bet-7",
+  "title": "The Tail",
+  "teaser": "Won the bet. Lost the year. That's the whole thing.",
+  "arc": "The Revenge Bet",
+  "mistake_number": 7,
+  "post_number": 7,
+  "scheduled_date": "2026-11-15",
   "scheduled_time": "02:00",
   "timezone": "America/New_York",
   "status": "ready",
   "main_article_file": "substack.md",
   "primary_channel": "substack",
   "substack_tags": [
-    "sports betting",
+    "revenge betting",
     "gambling",
-    "soft lines",
+    "tilt",
     "confessions",
     "Gen X",
     "predeve"
@@ -127,23 +127,24 @@
   "hook_qa": {
     "substack_note": {
       "candidates": [
-        "New post from Lou Zerr \u2014 mistake #5 of 943, part 1 of 7.\n\n\"I put $2,400 on a price that didn't exist yet, in a bathrobe, at 11:47 AM.\"\n\nThe Soft Open That Made Me Look Stupid\n\n{{substack_url}}",
-        "Here's what I thought I had figured out. I thought I had noticed a thing. Two platforms. Same event. Different prices in the morning. By afternoon, the prices would converge. Sometimes wildly. Twelve cents, fifteen cents, once a full twenty. If you got in early on the cheaper side, you were essentially getting a discount, and when the market caught up you'd be sitting on free money.\n\n{{substack_url}}",
-        "Lou Zerr, mistake #5, part 1 of 7. {{substack_url}}"
+        "New post from Lou Zerr \u2014 mistake #7 of 943, part 7 of 7.\n\n\"Won the bet. Lost the year. That's the whole thing.\"\n\nThe Tail\n\n{{substack_url}}",
+        "Here is what a decade of chasing did that I am still paying for.\n\n{{substack_url}}",
+        "Lou Zerr, mistake #7, part 7 of 7. {{substack_url}}"
       ],
-      "selected": "New post from Lou Zerr \u2014 mistake #5 of 943, part 1 of 7.\n\n\"I put $2,400 on a price that didn't exist yet, in a bathrobe, at 11:47 AM.\"\n\nThe Soft Open That Made Me Look Stupid\n\n{{substack_url}}"
+      "selected": "New post from Lou Zerr \u2014 mistake #7 of 943, part 7 of 7.\n\n\"Won the bet. Lost the year. That's the whole thing.\"\n\nThe Tail\n\n{{substack_url}}"
     },
     "bluesky": {
       "candidates": [
-        "Lou Zerr, mistake #5. I put $2,400 on a price that didn't exist yet, in a bathrobe, at 11:47 AM. {{substack_url}}"
+        "Lou Zerr, mistake #7. Won the bet. Lost the year. That's the whole thing. {{substack_url}}"
       ],
-      "selected": "Lou Zerr, mistake #5. I put $2,400 on a price that didn't exist yet, in a bathrobe, at 11:47 AM. {{substack_url}}"
+      "selected": "Lou Zerr, mistake #7. Won the bet. Lost the year. That's the whole thing. {{substack_url}}"
     }
   },
   "narrative": {
-    "arc": "The Soft Open That Made Me Look Stupid",
-    "mistake": "#5 of 943",
-    "post": "1 of 7",
-    "teaser": "I put $2,400 on a price that didn't exist yet, in a bathrobe, at 11:47 AM."
-  }
+    "arc": "The Revenge Bet",
+    "mistake": "#7 of 943",
+    "post": "7 of 7",
+    "teaser": "Won the bet. Lost the year. That's the whole thing."
+  },
+  "publish_date": "2026-12-10"
 }
