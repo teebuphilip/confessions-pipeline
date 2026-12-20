@@ -1,0 +1,66 @@
+{
+  "bundle_path": "marketing/content/2026-12-20-lou-bookie-years-01",
+  "post_id": "2026-12-20-lou-bookie-years-01",
+  "product": "confessionsofaloser",
+  "slug": "lou-bookie-years-01",
+  "title": "",
+  "status": "ready",
+  "scheduled_date": "2027-01-01",
+  "scheduled_time": "07:00",
+  "timezone": "America/New_York",
+  "arc": "the-bookie-years",
+  "post_number": 1,
+  "post_type": "free",
+  "teaser": "A smart 26-year-old with no income decided his edge in life was college football.",
+  "substack_tags": [],
+  "channels": {
+    "substack": "ready",
+    "substack_note": {
+      "base": "substack_note.md",
+      "files": [
+        "substack_note_morning.md",
+        "substack_note_afternoon.md",
+        "substack_note_evening.md"
+      ],
+      "items": [
+        {
+          "slot": "morning",
+          "file": "substack_note_morning.md",
+          "status": "ready"
+        },
+        {
+          "slot": "afternoon",
+          "file": "substack_note_afternoon.md",
+          "status": "ready"
+        },
+        {
+          "slot": "evening",
+          "file": "substack_note_evening.md",
+          "status": "ready"
+        }
+      ]
+    },
+    "substack_notes": {
+      "items": [
+        {
+          "slot": "morning",
+          "file": "substack_note_morning.md",
+          "status": "ready"
+        },
+        {
+          "slot": "afternoon",
+          "file": "substack_note_afternoon.md",
+          "status": "ready"
+        },
+        {
+          "slot": "evening",
+          "file": "substack_note_evening.md",
+          "status": "ready"
+        }
+      ]
+    },
+    "medium": "ready",
+    "bluesky": "stub",
+    "x": "stub"
+  }
+}
